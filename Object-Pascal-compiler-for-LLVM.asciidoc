@@ -2,8 +2,8 @@ This is a graduation project to [http://www.iesb.br IESB], which is scheduled fo
 
 ==Objectives==
 
-  # Create an [http://en.wikipedia.org/wiki/Object_Pascal Object Pascal] compiler following the specifications of the [http://www.freepascal.org/docs-html/ref/ref.html Free Pascal language reference guide] and [http://docwiki.embarcadero.com/RADStudio/en/Delphi_Language_Guide_Index Delphi language guide], which corresponds to [http://www.freepascal.org Free Pascal 2.6] (Delphi mode) and [http://www.embarcadero.com/products/delphi Delphi XE3]. 
-  # Use [http://llvm.org LLVM (Low Level Virtual Machine)] compiler backend (multiplatform code generator and optimizer). 
+. Create an [http://en.wikipedia.org/wiki/Object_Pascal Object Pascal] compiler following the specifications of the [http://www.freepascal.org/docs-html/ref/ref.html Free Pascal language reference guide] and [http://docwiki.embarcadero.com/RADStudio/en/Delphi_Language_Guide_Index Delphi language guide], which corresponds to [http://www.freepascal.org Free Pascal 2.6] (Delphi mode) and [http://www.embarcadero.com/products/delphi Delphi XE3]. 
+  . Use [http://llvm.org LLVM (Low Level Virtual Machine)] compiler backend (multiplatform code generator and optimizer). 
   # The compiler frontend (scanner and parser) will be [http://en.wikipedia.org/wiki/Self-hosting self-hosted], in other words, created in the Object Pascal language and compiling itself. 
   # Use and compile Free Pascal [http://lazarus-ccr.sourceforge.net/docs/rtl/index.html RTL (Runtime Library)] and its [http://lazarus-ccr.sourceforge.net/docs/fcl/index.html FCL (Free Component Library)]. 
   # Use the same [http://www.freepascal.org/docs.html Free Pascal documentation] with minimal exceptions. 
