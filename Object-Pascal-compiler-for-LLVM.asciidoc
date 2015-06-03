@@ -1,6 +1,6 @@
 This is a graduation project to [http://www.iesb.br IESB], which is scheduled for delivery in July 2012. The supervisor of this project is Professor [http://lattes.cnpq.br/7746085908957322 Joel Guilherme da Silva Filho]. One of the authors of this project also created [http://extpascal.googlecode.com ExtPascal], which allows the development of Web 2.0 applications with Object Pascal.
 
-__Objectives__
+==Objectives==
 
  . Create an [http://en.wikipedia.org/wiki/Object_Pascal Object Pascal] compiler following the specifications of the [http://www.freepascal.org/docs-html/ref/ref.html Free Pascal language reference guide] and [http://docwiki.embarcadero.com/RADStudio/en/Delphi_Language_Guide_Index Delphi language guide], which corresponds to [http://www.freepascal.org Free Pascal 2.6] (Delphi mode) and [http://www.embarcadero.com/products/delphi Delphi XE3]. 
   . Use [http://llvm.org LLVM (Low Level Virtual Machine)] compiler backend (multiplatform code generator and optimizer). 
